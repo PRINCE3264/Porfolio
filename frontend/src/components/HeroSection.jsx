@@ -5,9 +5,10 @@ import CyberBackground from "./CyberBackground";
 
 // Stable array outside component
 const titles = [
-  "Cyber Security Student",
-  "MERN Developer",
-  "Full Stack Learner",
+  ".Net Full Stack Devloper",
+  "MERN & MEAN Stack Developer",
+  "Devops Engineer",
+  "Flutter App Devloper",
   "Problem Solver",
 ];
 
@@ -113,9 +114,9 @@ md:pb-0
             mb-6
             "
           >
-            Aditya
+            PRINCE
             <br />
-            <span className="text-green-400">Vawhal</span>
+            <span className="text-green-400">VIDYARTHI</span>
           </h1>
 
           {/* Typing Title */}
@@ -141,8 +142,8 @@ md:pb-0
             mb-8
             "
           >
-            Passionate about building secure web applications, exploring ethical
-            hacking, and creating modern full-stack experiences with the MERN
+            Passionate about building secure web applications, exploring App
+            Devlopment and creating modern full-stack experiences with the MERN +MEAN + .Net
             stack.
           </p>
 
@@ -219,40 +220,45 @@ md:pb-0
             {/* Image Card */}
             <div
               className="
-relative
-overflow-hidden
-rounded-3xl
-border
-border-green-500/20
-bg-[#101010]/70
-backdrop-blur-md
-shadow-[0_0_35px_rgba(0,255,136,0.12)]
-group-hover:-translate-y-2
-group-hover:shadow-[0_0_45px_rgba(0,255,136,0.2)]
-transition-all
-duration-500
-p-2
-sm:p-4
-md:p-6
-"
+                relative
+                overflow-hidden
+                rounded-full
+                aspect-square
+                border
+                border-green-500/20
+                bg-[#101010]/70
+                backdrop-blur-md
+                shadow-[0_0_35px_rgba(0,255,136,0.12)]
+                group-hover:-translate-y-2
+                group-hover:shadow-[0_0_45px_rgba(0,255,136,0.2)]
+                transition-all
+                duration-500
+                p-2
+                sm:p-4
+                md:p-6
+                flex
+                items-center
+                justify-center
+              "
             >
               <img
                 src="/images/Profile.png"
                 alt="Aditya Vawhal"
                 draggable="false"
                 className="
-                w-[310px]
-sm:w-[350px]
-md:w-[390px]
-lg:w-[430px]
-                h-auto
-                object-cover
-                select-none
-                scale-110
-                md:scale-115
-                transition-transform
-                duration-500
-                group-hover:scale-120
+                  w-[310px]
+                  sm:w-[350px]
+                  md:w-[390px]
+                  lg:w-[430px]
+                  h-full
+                  object-cover
+                  rounded-full
+                  select-none
+                  scale-110
+                  md:scale-115
+                  transition-transform
+                  duration-500
+                  group-hover:scale-120
                 "
               />
             </div>

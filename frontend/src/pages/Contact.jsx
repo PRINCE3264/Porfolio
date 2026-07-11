@@ -89,7 +89,7 @@ function Contact() {
               </p>
 
               <p className="pl-5 text-gray-300">
-                Aditya Vawhal
+                PRINCE VIDYARTHI
               </p>
             </div>
 
@@ -107,23 +107,23 @@ function Contact() {
                   rel="noreferrer"
                   className="block text-gray-300 hover:text-green-400 transition-all break-all"
                 >
-                  GitHub → github.com/Aditya-1725
+                  GitHub → github.com/PRINCE3264
                 </a>
 
                 <a
-                  href="https://linkedin.com/in/aditya-vawhal-1725adi"
+                  href="https://www.linkedin.com/in/prince-kumar-vidyarthi-a8586a319"
                   target="_blank"
                   rel="noreferrer"
                   className="block text-gray-300 hover:text-green-400 transition-all break-all"
                 >
-                  LinkedIn → linkedin.com/in/aditya-vawhal-1725adi
+                  LinkedIn → https://www.linkedin.com/in/prince-kumar-vidyarthi-a8586a319
                 </a>
 
                 <a
                   href="mailto:adityavawhal000@gmail.com"
                   className="block text-gray-300 hover:text-green-400 transition-all break-all"
                 >
-                  Email → adityavawhal000@gmail.com
+                  Email → vidyarthiprince@gmail.com
                 </a>
               </div>
             </div>

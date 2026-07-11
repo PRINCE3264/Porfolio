@@ -4,11 +4,11 @@ function ProfileTerminal() {
   const terminalData = [
     {
       command: "whoami",
-      output: "Aditya Vawhal",
+      output: "PRINCE KUMAR VIDYARTHI",
     },
     {
       command: "education",
-      output: "B.Tech CSE (Cyber Security)",
+      output: "B.Tech(CSE)",
     },
     {
       command: "location",
@@ -16,11 +16,11 @@ function ProfileTerminal() {
     },
     {
       command: "cgpa",
-      output: "9.0 / 10",
+      output: "8.5 / 10",
     },
     {
       command: "socialconnect",
-      output: "linkedin.com/in/aditya-vawhal-1725adi",
+      output: "https://www.linkedin.com/in/prince-kumar-vidyarthi-a8586a319",
     },
   ];
 
@@ -143,7 +143,7 @@ function ProfileTerminal() {
 
             {line.command === "socialconnect" ? (
               <a
-                href="https://linkedin.com/in/aditya-vawhal-1725adi"
+                href="https://www.linkedin.com/in/prince-kumar-vidyarthi-a8586a319"
                 target="_blank"
                 rel="noreferrer"
                 className="

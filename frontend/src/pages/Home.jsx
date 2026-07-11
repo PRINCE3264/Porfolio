@@ -19,8 +19,7 @@ function Home() {
     const fetchProjects = async () => {
       try {
         const res = await API.get("/projects");
-        const featuredProjects = res.data
-          .filter((project) => project.featured)
+        const topProjects = res.data
           .sort((a, b) => {
             const dateA = a.createdAt
               ? new Date(a.createdAt).getTime()
@@ -31,9 +30,10 @@ function Home() {
               : new Date(b._id.substring(0, 8) * 1000).getTime();
 
             return dateB - dateA;
-          });
+          })
+          .slice(0, 3);
 
-        setProjects(featuredProjects);
+        setProjects(topProjects);
       } catch (error) {
         console.log(error);
       }
@@ -42,7 +42,10 @@ function Home() {
     const fetchExperiences = async () => {
       try {
         const res = await API.get("/experiences");
-        setExperiences(res.data.filter((experience) => experience.featured));
+        const topExperiences = res.data
+          .slice(0, 3);
+          
+        setExperiences(topExperiences);
       } catch (error) {
         console.log(error);
       }
@@ -83,15 +86,15 @@ function Home() {
 
           <div className="flex flex-col h-full min-h-[500px]">
             <h3 className="text-4xl font-bold mb-8">
-              Cyber Security Student &
-              <span className="text-green-400"> MERN Developer</span>
+              .Net Full Stack Devloper &
+              <span className="text-green-400"> Devops Engineer</span>
             </h3>
 
             <p className="text-gray-400 text-lg leading-9 mb-10">
-              I'm Aditya Vawhal, a Computer Science Engineering student
-              specializing in Cyber Security. I enjoy building secure web
-              applications, exploring ethical hacking, and creating modern
-              full-stack experiences with the MERN stack.
+              I'm PRINCE KUMAR VIDYARTHI, a Computer Science Engineering student
+              specializing in .Net,MERN,MEAN Stack and Devops Engineer. I enjoy building secure web
+              applications, exploring E-Commerce Cloth Shop, and creating modern
+              full-stack experiences with the Mean and .Net stack.
             </p>
 
             <div className="grid grid-cols-2 gap-5">
@@ -101,14 +104,14 @@ function Home() {
                 </p>
 
                 <p className="text-gray-300 text-sm">
-                  B.Tech CSE (Cyber Security)
+                  B.Tech CSE (Computer Science and Engineering)
                 </p>
               </div>
 
               <div className="bg-[#101010] border border-green-500/20 rounded-xl p-5 hover:border-green-400 hover:-translate-y-1 transition-all duration-300">
                 <p className="text-green-400 font-semibold mb-2">📊 CGPA</p>
 
-                <p className="text-gray-300 text-sm">9.0 / 10</p>
+                <p className="text-gray-300 text-sm">8.5 / 10</p>
               </div>
 
               <div className="bg-[#101010] border border-green-500/20 rounded-xl p-5 hover:border-green-400 hover:-translate-y-1 transition-all duration-300">
@@ -122,7 +125,7 @@ function Home() {
                   💻 Specialization
                 </p>
 
-                <p className="text-gray-300 text-sm">MERN + Cyber Security</p>
+                <p className="text-gray-300 text-sm">MERN + MEAN + .Net + Devops</p>
               </div>
             </div>
           </div>
@@ -137,8 +140,8 @@ function Home() {
         </h2>
 
         <div className="flex justify-center">
-  <div
-    className="
+          <div
+            className="
     grid
     grid-cols-2
     sm:grid-cols-3
@@ -150,11 +153,11 @@ function Home() {
     w-fit
     mx-auto
     "
-  >
-    {skills.map((skill) => (
-      <div
-        key={skill._id}
-        className="
+          >
+            {skills.map((skill) => (
+              <div
+                key={skill._id}
+                className="
         w-[155px]
         sm:w-44
         h-14
@@ -172,14 +175,14 @@ function Home() {
         transition-all
         duration-300
         "
-      >
-        <p className="text-green-400 font-mono text-[14px] sm:text-[15px] tracking-wide">
-          {">"} {skill.name}
-        </p>
-      </div>
-    ))}
-  </div>
-</div>
+              >
+                <p className="text-green-400 font-mono text-[14px] sm:text-[15px] tracking-wide">
+                  {">"} {skill.name}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
       </section>
       {/* Featured Experience */}
 
@@ -191,12 +194,12 @@ function Home() {
 
         <p className="text-center text-gray-400 max-w-2xl mx-auto mb-14">
           Internships, leadership roles and practical experiences that helped
-          shape my journey in Cyber Security and Full Stack Development.
+          shape my journey in Devops Engineer and .Net Full Stack Development.
         </p>
 
         {experiences.length > 0 && (
           <>
-            <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+            <div className="grid md:grid-cols-2 xl:grid-cols-3 gap-8 justify-items-center max-w-full mx-auto">
               {experiences.map((experience) => (
                 <ExperienceCard
                   key={experience._id}
@@ -309,8 +312,8 @@ duration-300
           </h3>
           <div className="mb-10">
             <p className="text-center text-gray-400 leading-8 max-w-2xl mx-auto mb-6">
-              I'm a Computer Science Engineering student exploring Cyber
-              Security, Web Development, and Application Development. Feel free
+              I'm a Computer Science Engineering student exploring .Net Full Stack Devloper
+              Web & App Development, and Application Development. Feel free
               to connect, check out my work, or follow my learning journey
               through the links below.
             </p>

@@ -81,7 +81,7 @@ function Navbar() {
           duration-300
           "
         >
-          Aditya
+          PRINCE
         </Link>
 
         {/* Desktop Navigation */}
@@ -103,12 +103,11 @@ function Navbar() {
                 tracking-wide
                 transition-all
                 duration-300
-                ${
-                  location.pathname ===
-                  item.path
+                ${location.pathname ===
+                    item.path
                     ? "text-green-400"
                     : "text-gray-300 hover:text-green-400"
-                }
+                  }
               `}
               >
                 {item.name}
@@ -122,12 +121,11 @@ function Navbar() {
                   bg-green-400
                   transition-all
                   duration-300
-                  ${
-                    location.pathname ===
-                    item.path
+                  ${location.pathname ===
+                      item.path
                       ? "w-full"
                       : "w-0"
-                  }
+                    }
                 `}
                 />
               </Link>
@@ -171,10 +169,9 @@ function Navbar() {
           backdrop-blur-xl
           border-t
           border-green-500/10
-          ${
-            menuOpen
-              ? "max-h-96 py-4"
-              : "max-h-0"
+          ${menuOpen
+            ? "max-h-96 py-4"
+            : "max-h-0"
           }
         `}
       >
@@ -198,11 +195,10 @@ function Navbar() {
                   border-green-500/5
                   transition-all
                   duration-300
-                  ${
-                    location.pathname ===
+                  ${location.pathname ===
                     item.path
-                      ? "text-green-400"
-                      : "text-gray-300 hover:text-green-400 hover:pl-2"
+                    ? "text-green-400"
+                    : "text-gray-300 hover:text-green-400 hover:pl-2"
                   }
                 `}
               >

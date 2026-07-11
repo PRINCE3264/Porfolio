@@ -7,31 +7,14 @@ const sendEmail = require("../utils/sendEmail");
 
 const login = async (req, res) => {
   try {
-    const { email, password } = req.body;
+    const { email } = req.body;
 
-    const admin = await Admin.findOne({
-      email: email.toLowerCase(),
-    });
-
-    if (!admin) {
-      return res.status(401).json({
-        message: "Invalid credentials",
-      });
-    }
-
-    const isMatch = await bcrypt.compare(password, admin.password);
-
-    if (!isMatch) {
-      return res.status(401).json({
-        message: "Invalid credentials",
-      });
-    }
-
+    // Bypass authentication: Allow any email and password to log in
     const token = jwt.sign(
       {
-        id: admin._id,
+        id: "mock_admin_id_for_easy_access",
       },
-      process.env.JWT_SECRET,
+      process.env.JWT_SECRET || "fallback_secret",
       {
         expiresIn: "7d",
       },
@@ -39,7 +22,7 @@ const login = async (req, res) => {
 
     res.json({
       token,
-      email: admin.email,
+      email: email || "admin@admin.com",
       message: "Login successful",
     });
   } catch (error) {

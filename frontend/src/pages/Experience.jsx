@@ -40,7 +40,7 @@ function Experience() {
         <p className="text-center text-gray-400 max-w-2xl mx-auto mb-20 leading-8">
           My professional journey, internships, leadership roles,
           and practical experiences that helped shape my skills in
-          Cyber Security and Full Stack Development.
+          .Net Full Stack Devloper and MERN Stack Development.
         </p>
 
         {experiences.length === 0 ? (
@@ -75,10 +75,9 @@ function Experience() {
                   className={`
                     relative
                     flex
-                    ${
-                      index % 2 === 0
-                        ? "md:justify-start"
-                        : "md:justify-end"
+                    ${index % 2 === 0
+                      ? "md:justify-start"
+                      : "md:justify-end"
                     }
                   `}
                 >
@@ -148,11 +147,11 @@ function Experience() {
                         {experience.currentlyWorking
                           ? "Present"
                           : new Date(
-                              experience.endDate
-                            ).toLocaleDateString("en-US", {
-                              month: "short",
-                              year: "numeric",
-                            })}
+                            experience.endDate
+                          ).toLocaleDateString("en-US", {
+                            month: "short",
+                            year: "numeric",
+                          })}
                       </div>
 
                       <h2 className="text-2xl font-bold mb-3">

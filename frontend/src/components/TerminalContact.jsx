@@ -7,7 +7,7 @@ function TerminalContact() {
       </p>
 
       <p className="mb-8">
-        Aditya Vawhal
+        PRINCE VIDYARTHI
       </p>
 
       <p className="text-green-400 mb-4">
@@ -17,28 +17,28 @@ function TerminalContact() {
       <div className="space-y-3 mb-8">
 
         <a
-          href="https://github.com/Aditya-1725"
+          href="https://github.com/PRINCE3264"
           target="_blank"
           rel="noreferrer"
           className="block text-gray-300 hover:text-green-400"
         >
-          GitHub → github.com/Aditya-1725
+          GitHub → github.com/PRINCE3264
         </a>
 
         <a
-          href="https://linkedin.com/in/aditya-vawhal-1725adi"
+          href="https://www.linkedin.com/in/prince-kumar-vidyarthi-a8586a319"
           target="_blank"
           rel="noreferrer"
           className="block text-gray-300 hover:text-green-400"
         >
-          LinkedIn → linkedin.com/in/aditya-vawhal-1725adi
+          LinkedIn → https://www.linkedin.com/in/prince-kumar-vidyarthi-a8586a319
         </a>
 
         <a
           href="mailto:adityavawhal000@gmail.com"
           className="block text-gray-300 hover:text-green-400"
         >
-          Email → adityavawhal000@gmail.com
+          Email → vidyarthiprince@gmail.com
         </a>
 
       </div>
