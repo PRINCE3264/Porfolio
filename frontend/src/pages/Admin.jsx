@@ -194,17 +194,9 @@ function Admin() {
       }
 
       if (editingCertificateId) {
-        await API.put(`/certificates/${editingCertificateId}`, data, {
-          headers: {
-            "Content-Type": "multipart/form-data",
-          },
-        });
+        await API.put(`/certificates/${editingCertificateId}`, data);
       } else {
-        await API.post("/certificates", data, {
-          headers: {
-            "Content-Type": "multipart/form-data",
-          },
-        });
+        await API.post("/certificates", data);
       }
 
       await fetchCertificates();
@@ -288,17 +280,9 @@ const handleCertificateEdit = (certificate) => {
       }
 
       if (editingId) {
-        await API.put(`/projects/${editingId}`, data, {
-          headers: {
-            "Content-Type": "multipart/form-data",
-          },
-        });
+        await API.put(`/projects/${editingId}`, data);
       } else {
-        await API.post("/projects", data, {
-          headers: {
-            "Content-Type": "multipart/form-data",
-          },
-        });
+        await API.post("/projects", data);
       }
 
       await fetchProjects();
