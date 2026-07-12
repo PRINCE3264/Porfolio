@@ -102,12 +102,12 @@ function Contact() {
 
               <div className="pl-5 space-y-3">
                 <a
-                  href="https://github.com/Aditya-1725"
+                  href="https://github.com/PRINCE3264"
                   target="_blank"
                   rel="noreferrer"
                   className="block text-gray-300 hover:text-green-400 transition-all break-all"
                 >
-                  GitHub → github.com/PRINCE3264
+                  GitHub → https://github.com/PRINCE3264
                 </a>
 
                 <a
